@@ -3,24 +3,24 @@
 import { useState } from 'react';
 
 export default function HomePage() {
-  const logoSrc = "/logo.png";
+  const logoSrc = "/Logo.png";
 
   const services = [
     {
       title: 'Power BI & Analytics',
-      desc: 'Interactive dashboards, KPI reporting, forecasting models, DAX optimization, and executive reporting for better business decisions.',
+      desc: 'Interactive dashboards, KPI reporting, forecasting models, DAX optimization and executive reporting for better business decisions.',
     },
     {
       title: 'Azure & Cloud Solutions',
-      desc: 'Azure integrations, identity workflows, automation, secure architecture, and cloud modernization for scalable operations.',
+      desc: 'Azure integrations, identity workflows, automation, secure architecture and cloud modernization for scalable operations.',
     },
     {
       title: 'Business Analysis',
-      desc: 'Requirements gathering, process mapping, stakeholder workshops, and solution design to turn business needs into delivery-ready plans.',
+      desc: 'Requirements gathering, process mapping, stakeholder workshops and solution design to turn business needs into delivery-ready plans.',
     },
     {
       title: 'Data Integration & Automation',
-      desc: 'SQL, APIs, ETL pipelines, reporting automation, and connected data solutions that reduce manual effort and improve accuracy.',
+      desc: 'SQL, APIs, ETL pipelines, reporting automation and connected data solutions that reduce manual effort and improve accuracy.',
     },
   ];
 
