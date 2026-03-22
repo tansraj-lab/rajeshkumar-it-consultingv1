@@ -3,7 +3,7 @@
 import { useState } from 'react';
 
 export default function HomePage() {
-  const logoSrc = "/Logo.png";
+  const logoSrc = "/Logov2.png";
 
   const services = [
     {
